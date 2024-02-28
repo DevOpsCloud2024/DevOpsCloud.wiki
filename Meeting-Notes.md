@@ -1,6 +1,6 @@
-### 15-2-2024
+## First Client Meeting (15-2-2024)
 
-QUESTIONS
+### Questions
 
 What are the roles? Students, admin? Teachers as well? Geen teachers 
 
@@ -13,6 +13,8 @@ How should the categorization work? Labels? Who makes the labels? Are course nam
 What kind of search functionality? On filters? On file names?
 
 How should the notification system work? How do you subscribe to a ‘category’? Should you get an email every time new content is uploaded to subscribed categories? Or daily/weekly emails? Voornamelijk voor admin (bv. als 1 gebruiker veel slechte documenten uploadt), nieuwsletter kan ook wel ofzo.
+
+### Some more notes
 
 Focus on process: Ansible, CI/CD pipeline (interface is not important)
 
