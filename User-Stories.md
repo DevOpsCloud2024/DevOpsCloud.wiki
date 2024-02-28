@@ -1,3 +1,5 @@
+_Should we also have requirements, or are user stories sufficient?_
+
 ### General
 
 As a user, I want to be able to sign up, so that I can access the system.
