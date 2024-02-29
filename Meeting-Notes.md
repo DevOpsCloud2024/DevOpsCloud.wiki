@@ -47,3 +47,10 @@ Slechte peer review minder zichtbaar of verwijderd door admin
 Persoon heeft gemiddeld van zoveel
 
 Als document slecht, dan notificatie
+
+## Sprint 1 Retrospective (29-2-2024)
+
+We were quite ambitious in the assigned tasks, but we managed to finish most of them. However, our implementations were very simplified and might need updating in the future.
+
+We sometimes merged directly to main, without PRs or reviews. This is definitely something to improve in the next sprint. This will also improve the updating of the project board.
+
