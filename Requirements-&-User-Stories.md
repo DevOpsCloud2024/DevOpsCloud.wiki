@@ -44,4 +44,4 @@ Analytics dashboard showing popular content, active contributors, and user engag
 
 A secure, scalable, and user-friendly student collaboration portal deployed in the cloud.
 
-Documentation on system architecture, security measures, and a cost estimate for varying user load.
+Documentation on system architecture, security measures, and a cost estimate for varying user loads.
