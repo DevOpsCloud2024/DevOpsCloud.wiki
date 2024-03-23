@@ -1,3 +1,5 @@
+_As our meetings were in Dutch, some of these notes are in Dutch._
+
 ## First Client Meeting (15-2-2024)
 
 ### Questions
@@ -53,4 +55,7 @@ Als document slecht, dan notificatie
 We were quite ambitious in the assigned tasks, but we managed to finish most of them. However, our implementations were very simplified and might need updating in the future.
 
 We sometimes merged directly to main, without PRs or reviews. This is definitely something to improve in the next sprint. This will also improve the updating of the project board.
+
+
+## We did not really make notes of subsequent meetings, as it was not really needed and useful.
 
