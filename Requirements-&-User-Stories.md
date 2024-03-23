@@ -1,4 +1,4 @@
-_Should we also have requirements, or are user stories sufficient?_
+# User Stories
 
 ### General
 
@@ -23,3 +23,25 @@ As a student, I want to be notified when a new document is added to an enrolled 
 As an admin, I want to receive a notification when the rating of a document falls below a quality threshold, so that I can delete it.
 
 As an admin, I want to delete documents, so that the platform only contains documents of high quality.
+
+# Functional Requirements
+
+User authentication and role-based access control (should have).
+
+Organized content repository categorised by courses and topics (should have).
+
+Search functionality with filters for easy content discover (should have).
+
+Content validation system, allowing peer review (should have).
+
+Notification system for updates or new content in subscribed categories (nice to have).
+
+Content management system allowing for easy upload, categorization, and retrieval of study materials (must have).
+
+Analytics dashboard showing popular content, active contributors, and user engagement metrics (extra).
+
+# Non-functional Requirements
+
+A secure, scalable, and user-friendly student collaboration portal deployed in the cloud.
+
+Documentation on system architecture, security measures, and a cost estimate for varying user load.
