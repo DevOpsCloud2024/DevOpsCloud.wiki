@@ -16,6 +16,8 @@ As a student, I want to indicate whether a document is of good or bad quality, s
 
 As a student, I want to upload documents and label them, such that other students can use them.
 
+As a student, I want to be notified when a new document is added to an enrolled course 
+
 ### Admin
 
 As an admin, I want to receive a notification when the rating of a document falls below a quality threshold.
